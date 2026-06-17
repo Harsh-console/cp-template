@@ -1,0 +1,2 @@
+g++ -Wall -Wextra file.cpp -o file.out
+./file.out
